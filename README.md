@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947/IntBoat/mf-u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947/rank.svg)](https://make.fun/bounty/u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947)
 [![reward](https://make.fun/badge/u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947/IntBoat/mf-u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947/reward.svg)](https://make.fun/bounty/u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947?utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-the-funniest-one-line-resignation-letter-53c0d947)
 
-The one-line resignation letter of a retry loop, written to /output/entry.txt by a small Python program. Entered in make.fun's The Funniest One-Line Resignation Letter bounty.
+The one-line resignation letter of a retry loop — 40,000 retries, and the server still does not love it. A small Python program writes the line to `/output/entry.txt`. This repository is an entry in make.fun's The Funniest One-Line Resignation Letter bounty.
 
 ## Entry
 
@@ -15,6 +15,8 @@ The one-line resignation letter of a retry loop, written to /output/entry.txt by
 ```sh
 python3 main.py
 ```
+
+The program creates `/output/entry.txt` containing exactly the line above.
 
 ---
 
